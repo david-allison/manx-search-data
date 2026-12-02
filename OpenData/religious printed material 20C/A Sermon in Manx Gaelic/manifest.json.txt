@@ -1,0 +1,11 @@
+{
+  "created": "1815-02-05",
+  "ident": "A-Sermon-In-Manx-Gaelic",
+  "name": "A Sermon in Manx Gaelic Preached by a Manx Vicar early in the 19th century",
+  "author": "Unknown",
+  "Editor": "Séamus Kavanagh",
+  "notes": "A sermon written as early as Feb 05 1815, transcribed and edited by Séamus Kavanagh with indexed TEXTUAL READINGS, CORRECTIONS AND NOTES in 1947, for publication in Feilscribhinn Torna, a University College, Cork publication to commemorate the poet Tadhg Ó Donnchadha, with permission for it to also be published by Yn Çheshaght Ghailckagh.",
+  "original": "Manx",
+  "transcription": "Sermon; Séamus Kavanagh; Kavanagh's edition & commentary; R.Teare.",
+  "source": "'A Sermon in Manx Gaelic Preached by a Manx Vicar early in the 19th century' Yn Çheshaght Ghailckagh. 1947."
+}
