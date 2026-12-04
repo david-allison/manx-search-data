@@ -1,0 +1,11 @@
+{
+  "created": "1820-08-10",
+  "ident": "Illiam-Dounn",
+  "name": "Illiam Dounn",
+  "type": "Political Manuscript",
+  "transcribed": "R. Teare",
+  "original": "Manx",
+  "author": "Unknown",
+  "source": "Manx Museum Library ‘Harrison Papers’ MD 436/7/2",
+  "notes": "A loose manuscript of 3 pages, the final two verses of which criticise false counsellors who decieve Lord Athol. During this period John Murray, 4th Duke of Athol (whose parents had sold the sovereignty of Mann to the British Crown in 1765) was governor.,”
+  "uploaded by": "Rob Teare"
