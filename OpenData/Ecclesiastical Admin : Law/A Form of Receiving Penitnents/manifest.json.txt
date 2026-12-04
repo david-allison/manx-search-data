@@ -1,0 +1,12 @@
+{
+  "created": "1706-05-16",
+  "ident": "A-Form-of-Receiving-Penitents",
+  "name": "A-Form-of-Receiving-Penitents",
+  "notes": "Manuscript consists of pages in a copy book, with a note added in 1714 (included). Both the body and additional note appear to be in the hand of Bishop Thomas Wilson. Instructions to clergy for the conduct of proceedings are in English only. The manuscript also contains three other sections that are not included here as they contain no Manx; 1) a page with a list of names (likely to be penitents) with the year 1793 above the final section, 2)'The Warden's Charge Dat: 16th. May 1761' by Bishop Hildesley, which consists of a list of the duties of a church minister and of a church warden, given at Bishop's Court on said date. 3) The heads of the laws promulgated at Tynwald in 1737.",
+  "Author": "Thomas Wilson, Bishop of Sodor & Mann",
+  "Transcription": "R.Teare",
+  "Translation": "Unkown",
+  "type": "Ecclesiastical Admin",
+  "original": "English",
+  "source": "Manx Museum; 'The Harrison Papers'. MD 436/7/7",
+}
