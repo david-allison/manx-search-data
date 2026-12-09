@@ -1,0 +1,14 @@
+{
+  "created": "1883-01-01",
+  "ident": "Ec-ny-Fiddleryn",
+  "name": "Ec ny Fiddleryn",
+  "Type": "Ballad",
+  "notes": "John Strachan (1862-1907) spent a few days at Port Erin with an Irish speaking friend, Father John Henebry, in 1883, where they collected this song from Thomas Kermode of Bradda. Kermode recited the song, and explained it. Strachan visited Kermode again in 1896 although Kermode was ill at the time. Strachan’s transcription and translation were published in Vol. 1 of Zeitschrift Fuer Celtische Philologie in1897 (p.54-58). Strachan says he has no special training in phonetics (although familiar with Rhys’ work). He says that whilst his attempt to transcribe Kermode’s words is only an approximation, two Manxmen were able to understand it when read to them. As Strachan says Kermode explained the song to him, Strachan’s translation is used and the conversion of Strachan’s phonetic rendering of the Manx agrees with that translation.",
+  "author": "Thomas Kermode",
+  "translator": "J. Strachan",
+  "Transcription": "J. Strachan",
+  "Transcription into Manx standard Manx": "R. Teare",
+  "type": "Poem",
+  "original": "Manx",
+  "source": "https://archive.org/details/zeitschrift_fuer_celtische_philologie_1897_1/page/54/mode/2up"
+}
