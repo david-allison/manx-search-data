@@ -1,0 +1,10 @@
+{
+  "created": "1940-07-05",
+  "ident": "Acts-1940",
+  "name": "Slattysyn 1941",
+  "author": "unknown",
+  "Transcribed by": "R.Teare",
+  "original": "English",
+  "iMuseum": "MS D200",
+  "notes": "MS D200. Abstracts of the Acts of Tynwald proclamated on July 5th 1940."
+}
