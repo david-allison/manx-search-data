@@ -1,0 +1,10 @@
+{
+  "created": "1934-07-05",
+  "ident": "Acts-1934",
+  "name": "Slattysyn 1934",
+  "author": "unknown",
+  "transcribed by": "R.Teare",
+  "original": "English",
+  "iMuseum": "MS D200",
+  "notes": "MS D200. Abstracts of the Acts of Tynwald proclamated on July 5th 1934."
+}
