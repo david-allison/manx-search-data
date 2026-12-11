@@ -1,0 +1,10 @@
+{
+  "created": "1937-07-05",
+  "ident": "Acts-1937",
+  "name": "Slattysyn 1937",
+  "author": "J. Kewley",
+  "original": "English",
+  "transcribed by": "R.Teare",
+  "iMuseum": "MS D200",
+  "notes": "MS D200. Abstracts of the Acts of Tynwald proclamated on July 5th 1937."
+}
