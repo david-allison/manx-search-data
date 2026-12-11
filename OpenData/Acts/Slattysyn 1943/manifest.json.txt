@@ -1,0 +1,10 @@
+{
+  "created": "1943-07-05",
+  "ident": "Acts-1943",
+  "name": "Slattysyn 1943",
+  "author": "unknown",
+  "transcribed": "RT",
+  "original": "English",
+  "iMuseum": "MS D200",
+  "notes": "MS D200. Abstracts of the Acts of Tynwald proclamated on July 5th 1943."
+}
